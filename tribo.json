@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "uuid": "0994a33d-7694-4621-9139-ab86a46902b2",
+  "id": "tribo-os--0994a33d769446219139ab86a46902b2",
+  "nome": "Tupã",
+  "versao": "0.1.0",
+  "categoria": "Internet",
+  "descricao": "aplicativo de correio do Tribo OS. Prévia experimental com recursos de demonstração.",
+  "licenca": "BSD-2-Clause",
+  "entrada": "index.html",
+  "modulo": null,
+  "servicos": [
+    "mail.client"
+  ],
+  "dependencias": [],
+  "permissoes": [],
+  "tipo": "web"
+}
